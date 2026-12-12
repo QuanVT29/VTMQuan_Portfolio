@@ -206,7 +206,7 @@ Kubernetes (k3d/K3s), Gitea, Tekton Pipelines, Tekton Triggers, Kaniko, Trivy, H
 | 7 | Load Balancing & Auto Scaling | ALB, Auto Scaling Group (ASG) | ALB Layer 7 path/host routing, Target Groups, ASG Launch Templates, scaling policies, and self-healing health checks. |
 | 8 | Serverless & Async Integration | Lambda, SQS, SNS, EventBridge | Event-driven architecture: SQS queue decoupling & DLQ, Lambda compute, SNS fan-out alerts, EventBridge routing & cron. |
 | 9 | Monitoring, Auditing & Troubleshooting | CloudWatch, CloudTrail | CloudWatch metrics, logs & alarms, CloudTrail API audit trails, and operational incident troubleshooting. |
-| 10 | Capstone Project: Async Order System | Full-Stack Integration (Sessions 1–9) | AWS Console & Starter Pack deployment (S3, CloudFront, VPC, ALB/ASG, DynamoDB, SQS, Lambda, SNS), chaos/audit testing & cleanup. |
+| 10 | Capstone Project: Async Order System | Full-Stack Integration (Sessions 1–9) | |
 
 </div>
 
