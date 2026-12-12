@@ -192,8 +192,21 @@ Kubernetes (k3d/K3s), Gitea, Tekton Pipelines, Tekton Triggers, Kaniko, Trivy, H
 <br>
 
 **Portfolio Maintained by Võ Tá Minh Quân**  
-*Cloud Operations & Devops Engineer • Information Assurance*  
+*Cloud Operations & Devops • Information Assurance*  
 *Da Nang City, Vietnam*
+
+| Session | Topic | Core Services | Key Focus |
+| :---: | :--- | :--- | :--- |
+| 1 | Cloud Fundamentals & Environment Setup | AWS Global Infra, IAM Root MFA, Budgets | Cloud service models, Shared Responsibility, Free Tier setup, root MFA, Budget billing alerts, AWS Console & CLI basics. |
+| 2 | Security, Identity & Secrets Management | IAM, KMS, SSM Parameter Store | User/Group/Role access management, least privilege policies, KMS data encryption, secret storage with SSM. |
+| 3 | Core Networking & DNS | VPC, Subnets, IGW, NAT GW, Route 53 | Multi-AZ VPC design, Public/Private subnets, Route Tables, NAT Gateway routing, Security Groups & NACLs. |
+| 4 | Compute & Block/File Storage | EC2, EBS, EFS | Automated EC2 provisioning via User Data, EBS volume attaching/formatting, Multi-AZ file sharing with EFS. |
+| 5 | Object Storage & Content Delivery | S3, CloudFront | S3 bucket management (Lifecycle, Versioning), CloudFront CDN acceleration, and origin protection via OAC. |
+| 6 | Relational/NoSQL Databases & Caching | RDS, DynamoDB, ElastiCache | Multi-AZ RDS & Read Replicas, DynamoDB keys & GSI/LSI design, in-memory caching with Redis/Memcached. |
+| 7 | Load Balancing & Auto Scaling | ALB, Auto Scaling Group (ASG) | ALB Layer 7 path/host routing, Target Groups, ASG Launch Templates, scaling policies, and self-healing health checks. |
+| 8 | Serverless & Async Integration | Lambda, SQS, SNS, EventBridge | Event-driven architecture: SQS queue decoupling & DLQ, Lambda compute, SNS fan-out alerts, EventBridge routing & cron. |
+| 9 | Monitoring, Auditing & Troubleshooting | CloudWatch, CloudTrail | CloudWatch metrics, logs & alarms, CloudTrail API audit trails, and operational incident troubleshooting. |
+| 10 | Capstone Project: Async Order System | Full-Stack Integration (Sessions 1–9) | AWS Console & Starter Pack deployment (S3, CloudFront, VPC, ALB/ASG, DynamoDB, SQS, Lambda, SNS), chaos/audit testing & cleanup. |
 
 </div>
 
